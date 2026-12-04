@@ -3,9 +3,9 @@
 
 This project archives Bing daily wallpaper data from 2016-03-05 to the present, and provides a Cloudflare Workers website, JSON API, direct image link interface, and batch download capabilities.
 
-Total images: **3928**
+Total images: **3929**
 
-Latest data date: **20261204**
+Latest data date: **20261205**
 
 ## 🚀 Features
 
